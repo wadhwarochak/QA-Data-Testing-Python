@@ -1,0 +1,8 @@
+pytest
+pandas
+requests
+sqlalchemy
+pymysql
+python-dotenv
+pyyaml
+allure-pytest
